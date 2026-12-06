@@ -75,13 +75,13 @@ All scanning activities were performed against an authorized local laboratory en
 
 Identification of repeated TCP SYN packets targeting multiple destination ports during an authorized local Nmap scan.
 
-![Port Scan Detection](screenshots/port-scan-detection.png)
+![Port Scan Detection](port-scan-detection.png)
 
 ### TCP Reset Analysis
 
 Analysis of TCP RST responses indicating closed ports.
 
-![TCP Reset Analysis](screenshots/tcp-reset-analysis.png)
+![TCP Reset Analysis](tcp-reset-analysis.png)
 
 ## Packet Capture Evidence
 
