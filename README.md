@@ -69,3 +69,40 @@ The laboratory demonstrated how network traffic can be captured, filtered and in
 ## Disclaimer
 
 All scanning activities were performed against an authorized local laboratory environment. This project was created for educational purposes.
+## Investigation Screenshots
+
+### TCP SYN Port Scan Detection
+
+Identification of repeated TCP SYN packets targeting multiple destination ports during an authorized local Nmap scan.
+
+![Port Scan Detection](screenshots/port-scan-detection.png)
+
+### TCP Reset Analysis
+
+Analysis of TCP RST responses indicating closed ports.
+
+![TCP Reset Analysis](screenshots/tcp-reset-analysis.png)
+
+## Packet Capture Evidence
+
+- Total packets: 42
+- Protocol: TCP
+- Source IP: 127.0.0.1
+- Destination IP: 127.0.0.1
+- Capture duration: 0.04098 seconds
+- TCP payload: None
+- Hardware and OS metadata: Removed
+
+[Download PCAPNG Evidence](port-scan-investigation.pcapng)
+
+## Project Documentation
+
+- [Network Traffic Analysis](reports/network-traffic-analysis.md)
+- [Port Scan Investigation](reports/port-scan-investigation.md)
+- [Wireshark Filter Library](wireshark-filters.md)
+
+## References
+
+- https://www.wireshark.org/
+- https://nmap.org/
+- https://attack.mitre.org/techniques/T1046/
